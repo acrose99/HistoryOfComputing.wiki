@@ -1,0 +1,26 @@
+About the Timeline
+==================
+
+The timeline is the most fundamental part of our project.
+
+It is also deceptively simple!
+
+It mainly consents of just a bunch of events and the gradient.
+
+Design
+----------
+
+* Header
+* Background
+
+All of the Events
+
+* Footer
+
+Our current concept
+-------------------
+
+WIP
+
+For more, see :doc:`Code-Event`.
+-----------------------------------
