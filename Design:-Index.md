@@ -1,1 +1,1 @@
-[Timeline](wiki/Design: Timeline)
+[[Timeline|Design: Timeline]]
