@@ -89,8 +89,8 @@ The Basic Unique Styling Code for an Event In Focus
       }
   
       const STYLEPROPGOESHEREBar = {
-        color: 'BACKGROUND COLOR FOR BAR GOES HERE',
-        backgroundColor: '#ffffff',
+        color: 'BUTTON COLOR FOR BAR GOES HERE',
+        backgroundColor: 'BACKGROUND COLOR FOR BAR GOES HERE',
       }
      
 Then apply these styles in an if statement in EventInFocus.js 
